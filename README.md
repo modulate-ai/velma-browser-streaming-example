@@ -16,7 +16,7 @@ The screenshots come from real calls to Velma, not mock data. The one above play
 
 ## Run it
 
-You need Node 20 or newer and a Velma API key from [platform.modulate.ai](https://platform.modulate.ai/signup-request).
+You need Node 20 or newer and a Velma API key from [platform.modulate.ai](https://platform.modulate.ai/signup-request?utm_source=github&utm_medium=repo&utm_campaign=infrasity_m2_repo4).
 
 ```bash
 git clone https://github.com/modulate-ai/velma-browser-streaming-example.git
@@ -121,10 +121,10 @@ All from `E2E_LIVE=1 npm run test:e2e`, using a fake microphone that plays `fixt
 
 ## Links
 
-- [Velma docs](https://docs.modulate.ai)
-- [Speech-to-text streaming](https://docs.modulate.ai/api-reference/stt/streaming) and [deepfake detection streaming](https://docs.modulate.ai/api-reference/svd/streaming)
-- [Transcription overview](https://docs.modulate.ai/get-started/stt) and [Deepfake Detection overview](https://docs.modulate.ai/get-started/deepfake)
-- [Authentication and rate limits](https://docs.modulate.ai/guides/authentication) and [FAQ](https://docs.modulate.ai/faq)
+- [Velma docs](https://docs.modulate.ai?utm_source=github&utm_medium=repo&utm_campaign=infrasity_m2_repo4)
+- [Speech-to-text streaming](https://docs.modulate.ai/api-reference/stt/streaming?utm_source=github&utm_medium=repo&utm_campaign=infrasity_m2_repo4) and [deepfake detection streaming](https://docs.modulate.ai/api-reference/svd/streaming?utm_source=github&utm_medium=repo&utm_campaign=infrasity_m2_repo4)
+- [Transcription overview](https://docs.modulate.ai/get-started/stt?utm_source=github&utm_medium=repo&utm_campaign=infrasity_m2_repo4) and [Deepfake Detection overview](https://docs.modulate.ai/get-started/deepfake?utm_source=github&utm_medium=repo&utm_campaign=infrasity_m2_repo4)
+- [Authentication and rate limits](https://docs.modulate.ai/guides/authentication?utm_source=github&utm_medium=repo&utm_campaign=infrasity_m2_repo4) and [FAQ](https://docs.modulate.ai/faq?utm_source=github&utm_medium=repo&utm_campaign=infrasity_m2_repo4)
 
 ## Licence
 

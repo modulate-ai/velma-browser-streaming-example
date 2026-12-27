@@ -171,6 +171,17 @@ for (const [name, message] of [
   });
 }
 
+test.describe('with JavaScript disabled', () => {
+  test.use({ javaScriptEnabled: false });
+
+  test('explains how to start the demo', async ({ page }) => {
+    await page.goto(baseURL);
+    const message = page.locator('header noscript p');
+    await expect(message).toBeVisible();
+    await expect(message).toContainText(/turn on JavaScript and reload/i);
+  });
+});
+
 test('page does not overflow at phone width', async ({ page }) => {
   await page.setViewportSize({ width: 360, height: 800 });
   await page.goto(baseURL);
